@@ -1,11 +1,11 @@
-© 2026 islam13i. Все права защищены.
+© 2027 islam13i. Все права защищены.
 
 В игру можно играть по адресу https://islam13i.github.io/worm-mutant-play/
 Копировать, менять и выкладывать код, графику и звук в другом месте без письменного разрешения автора нельзя. Правила GitHub разрешают другим его пользователям смотреть этот репозиторий и делать форк внутри GitHub, больше никаких прав это не даёт.
 
 Чужие части живут по своим лицензиям: three.js (MIT, текст в three-LICENSE.txt), шрифт Rubik (SIL Open Font License 1.1, текст в rubik-LICENSE.txt).
 
-© 2026 islam13i. All rights reserved.
+© 2027 islam13i. All rights reserved.
 
 You may play the game at https://islam13i.github.io/worm-mutant-play/
 The code, graphics and sound may not be copied, modified or redistributed elsewhere without written permission from the author. GitHub terms let its users view this repository and fork it within GitHub; no other rights are granted.

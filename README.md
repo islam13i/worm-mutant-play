@@ -8,6 +8,6 @@
 
 ## Права
 
-© 2026 islam13i. Все права защищены. Играть можно, копировать и выкладывать в другом месте без разрешения нельзя. Подробнее в [LICENSE.txt](LICENSE.txt).
+© 2027 islam13i. Все права защищены. Играть можно, копировать и выкладывать в другом месте без разрешения нельзя. Подробнее в [LICENSE.txt](LICENSE.txt).
 
 All rights reserved. Playing is fine, copying or re-uploading without permission is not.
